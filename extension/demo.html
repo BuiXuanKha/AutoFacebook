@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ScanPostFB — Xem thử giao diện</title>
+    <link rel="stylesheet" href="content.css" />
+    <style>
+      body {
+        font-family: "Segoe UI", system-ui, sans-serif;
+        background: #e4e6eb;
+        margin: 0;
+        padding: 24px;
+      }
+      .card {
+        max-width: 520px;
+        margin: 0 auto;
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+        padding: 12px 16px 16px;
+      }
+      .head {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #cbd5e1, #94a3b8);
+      }
+      h4 {
+        margin: 0;
+        font-size: 15px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0;
+      }
+      h4 a {
+        color: #050505;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      h4 a:hover {
+        text-decoration: underline;
+      }
+      .meta {
+        font-size: 13px;
+        color: #65676b;
+        margin-top: 2px;
+      }
+      .post {
+        margin-top: 12px;
+        font-size: 15px;
+        line-height: 1.4;
+        white-space: pre-wrap;
+      }
+      .hint {
+        max-width: 520px;
+        margin: 16px auto 0;
+        font-size: 13px;
+        color: #444;
+        background: #fff;
+        padding: 12px 16px;
+        border-radius: 8px;
+      }
+      .actions {
+        border-top: 1px solid #e4e6eb;
+        margin-top: 12px;
+        padding-top: 8px;
+        color: #65676b;
+        font-size: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card" role="article" id="demo-post">
+      <div class="head">
+        <div class="avatar" aria-hidden="true"></div>
+        <div>
+          <h4>
+            <a
+              href="https://www.facebook.com/nguyen.phuong.nhung.355594"
+              data-demo-name
+              >Nguyen Phuong Nhung</a
+            >
+            <span class="autofb-copy-wrap">
+              <button type="button" class="autofb-copy-btn" id="demo-btn" title="Demo">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <rect x="8" y="8" width="12" height="14" rx="2" stroke="currentColor" stroke-width="2"/>
+                  <path d="M6 6h10v12H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2"/>
+                </svg>
+              </button>
+            </span>
+          </h4>
+          <div class="meta">9 giờ · Công khai</div>
+        </div>
+      </div>
+      <p class="post" id="demo-text">
+#Đất đấu giá Chu Đậu Thái Tân Nam Sách Hải Dương
+Dt: 5m mặt tổng 90m2
+Liên hệ: 0987 654 321 hoặc 0912.345.678
+      </p>
+      <div class="actions">Thích · Bình luận · Chia sẻ</div>
+    </div>
+
+    <div class="hint">
+      Đây là <strong>bản mô phỏng</strong> nút cam trên Facebook (cạnh tên). Trên
+      facebook.com thật, extension tự gắn nút vào mỗi bài.
+      <br /><br />
+      Trên trang này bấm nút để xem dữ liệu sẽ gửi lên API (không cần đăng nhập FB).
+    </div>
+
+    <script src="demo.js"></script>
+  </body>
+</html>

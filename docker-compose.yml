@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: autofb
+      POSTGRES_PASSWORD: autofb_secret
+      POSTGRES_DB: autofacebook
+    ports:
+      - "5433:5432"
+    volumes:
+      - autofb_pg_data:/var/lib/postgresql/data
+      - ./backend/migrations/001_init.sql:/docker-entrypoint-initdb.d/001_init.sql
+
+volumes:
+  autofb_pg_data:

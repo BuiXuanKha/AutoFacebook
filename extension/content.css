@@ -1,0 +1,140 @@
+.autofb-post-root {
+  position: relative !important;
+}
+
+.autofb-copy-wrap {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 6px;
+  vertical-align: middle;
+  position: relative;
+  z-index: 5;
+}
+
+.autofb-copy-wrap--float {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  margin: 0;
+  z-index: 5000;
+}
+
+.autofb-copy-wrap--action {
+  display: inline-flex;
+  margin-left: auto;
+  padding-left: 8px;
+  flex-shrink: 0;
+}
+
+.autofb-copy-btn::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.autofb-copy-btn {
+  position: relative;
+}
+
+.autofb-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #fb923c 0%, #ea580c 100%);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(234, 88, 12, 0.45);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.autofb-copy-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 2px 8px rgba(234, 88, 12, 0.55);
+}
+
+.autofb-copy-btn:active {
+  transform: scale(0.96);
+}
+
+.autofb-copy-btn--busy {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.autofb-copy-btn:disabled {
+  pointer-events: none;
+}
+
+.autofb-saved-tag {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 6px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  border: 1px solid #22c55e;
+  background: #ecfdf5;
+  color: #15803d;
+  font: 700 11px/1.3 "Segoe UI", system-ui, sans-serif;
+  white-space: nowrap;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+#autofb-toast-stack {
+  position: fixed;
+  top: auto;
+  left: auto;
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: max(88px, env(safe-area-inset-bottom, 0px) + 72px);
+  z-index: 2147483647;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-end;
+  gap: 8px;
+  pointer-events: none;
+  max-width: min(420px, calc(100vw - 24px));
+  transform: none;
+}
+
+#autofb-toast-stack .autofb-toast {
+  pointer-events: auto;
+  padding: 11px 14px;
+  border-radius: 10px;
+  font: 13px/1.45 "Segoe UI", system-ui, sans-serif;
+  color: #fff;
+  max-width: min(420px, calc(100vw - 24px));
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+  white-space: pre-wrap;
+  animation: autofb-toast-in 0.2s ease-out;
+}
+
+@keyframes autofb-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.autofb-toast-ok {
+  background: #15803d;
+}
+
+.autofb-toast-warn {
+  background: #b45309;
+}
+
+.autofb-toast-err {
+  background: #b91c1c;
+}

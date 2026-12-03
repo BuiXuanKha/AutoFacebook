@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ScanPostFB — Cấu hình</title>
+    <style>
+      body {
+        font-family: "Segoe UI", sans-serif;
+        padding: 16px;
+        max-width: 440px;
+      }
+      label {
+        display: block;
+        margin-top: 12px;
+        font-weight: 600;
+      }
+      input {
+        width: 100%;
+        padding: 8px;
+        margin-top: 4px;
+        box-sizing: border-box;
+      }
+      .row {
+        display: flex;
+        gap: 8px;
+        margin-top: 16px;
+      }
+      button {
+        padding: 8px 16px;
+        background: #2563eb;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      button.secondary {
+        background: #64748b;
+      }
+      #status {
+        margin-top: 12px;
+      }
+      #status.ok {
+        color: #15803d;
+      }
+      #status.err {
+        color: #b91c1c;
+      }
+      .hint {
+        font-size: 13px;
+        color: #555;
+        margin-top: 12px;
+        line-height: 1.45;
+      }
+      code {
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>ScanPostFB — Lưu bài viết</h1>
+    <p class="hint">
+      Bấm nút cam trên bài → gửi profile + SĐT + nội dung bài vào PostgreSQL.
+    </p>
+
+    <label for="apiUrl">URL API</label>
+    <input id="apiUrl" type="url" placeholder="http://localhost:3847" />
+
+    <label for="apiToken">API Token (Bearer)</label>
+    <input id="apiToken" type="password" autocomplete="off" />
+
+    <div class="row">
+      <button id="save" type="button">Lưu cấu hình</button>
+      <button id="test" type="button" class="secondary">Kiểm tra API</button>
+    </div>
+
+    <p id="status"></p>
+
+    <p class="hint">
+      Dev mặc định: chạy <code>npm run dev</code> trong <code>backend</code>, PostgreSQL port
+      <code>5433</code>. Token mặc định trùng file <code>.env</code> ở project.
+    </p>
+    <script src="options.js"></script>
+  </body>
+</html>

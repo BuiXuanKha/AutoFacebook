@@ -1,0 +1,9 @@
+{
+  "name": "autofacebook",
+  "private": true,
+  "scripts": {
+    "icons": "node extension/scripts/gen-icons.mjs",
+    "dev:api": "npm run dev --prefix backend",
+    "dev:web": "npm run dev --prefix frontend"
+  }
+}

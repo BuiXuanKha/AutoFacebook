@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="head">
+      <span class="dot" aria-hidden="true"></span>
+      <h1>ScanPostFB</h1>
+      <a href="#" id="open-options" class="head-link" title="Cấu hình API">⚙</a>
+    </header>
+
+    <input
+      type="search"
+      id="search"
+      class="search"
+      placeholder="Tìm tên chủ, nội dung bài, SĐT…"
+      autocomplete="off"
+    />
+
+    <p id="status" class="status" hidden></p>
+
+    <ul id="list" class="lot-list"></ul>
+
+    <footer class="foot">
+      <button type="button" id="open-admin" class="foot-btn">Mở trang quản lý</button>
+      <a href="#" id="open-demo" class="foot-link">Demo UI</a>
+    </footer>
+    <script src="popup.js"></script>
+  </body>
+</html>
